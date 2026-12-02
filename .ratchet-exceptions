@@ -1,5 +1,4 @@
 # Files that still use the global React namespace for types; ratchet-check.sh skips them.
-src/components/Nav.tsx
 src/components/NavItem.tsx
 src/components/NavList.tsx
 src/components/Tag.tsx
