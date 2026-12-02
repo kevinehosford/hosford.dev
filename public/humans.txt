@@ -1,0 +1,3 @@
+/* TEAM */
+Author: Kevin Hosford
+Site: https://hosford.dev
