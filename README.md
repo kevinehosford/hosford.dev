@@ -4,6 +4,8 @@ Source for [hosford.dev](https://hosford.dev). TanStack Start and Tailwind, depl
 
 ## Development
 
+Install dependencies, run the site locally, and run the tests.
+
 ```sh
 pnpm install
 pnpm dev
